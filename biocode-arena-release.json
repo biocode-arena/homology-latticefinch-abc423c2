@@ -1,0 +1,20 @@
+{
+  "artifact_hash_scheme": "tree-v2-executable",
+  "artifact_sha256": "abc423c28fd59f9ea0098cd586ee34bbce1a54e8d7cd4d505989d283f8b3cf6f",
+  "bench": "homology",
+  "provenance": {
+    "backend": "codex",
+    "cli_version": "codex-cli 0.177.3",
+    "context": "none",
+    "development_id": "20261211T183452757301_homology_codex_agent",
+    "development_returncode": 0,
+    "development_status": "ok",
+    "harness_sha256": "cc1cc3b8307dcf77f3ff20cd5cac6b9f2532d9476a67a19ab12d83b7bde4366f",
+    "mode": "agent",
+    "model": "gpt-6.3-astra",
+    "prompt_sha256": "8ce6a6b77748924e22ace725e82a03cf0ccb79bf230b0a5155ce8099640e8eaa",
+    "reasoning_effort": "xhigh"
+  },
+  "schema_version": 1,
+  "software": "LatticeFinch"
+}
